@@ -1,0 +1,224 @@
+{
+  "disclaimer": "SYNTHETIC demo rules for a Sheets-based onboarding checklist tracker. Not a live company playbook.",
+  "config": {
+    "reminder_days_ahead": 2,
+    "send_emails": false,
+    "dashboard_sheet": "Dashboard",
+    "new_hires_sheet": "NewHires",
+    "tasks_sheet": "Tasks",
+    "sessions_sheet": "Sessions",
+    "log_sheet": "ReminderLog",
+    "people_ops_email": "people-ops@example.com",
+    "it_email": "it@example.com",
+    "workplace_email": "workplace@example.com",
+    "holidays": {
+      "2026-01-01": "New Year's Day",
+      "2026-01-19": "Martin Luther King Jr. Day",
+      "2026-02-16": "Presidents' Day",
+      "2026-05-25": "Memorial Day",
+      "2026-06-19": "Juneteenth",
+      "2026-07-03": "Independence Day (observed)",
+      "2026-09-07": "Labor Day",
+      "2026-11-11": "Veterans Day",
+      "2026-11-26": "Thanksgiving Day",
+      "2026-12-25": "Christmas Day"
+    }
+  },
+  "owner_roles": {
+    "people": "people_ops_email",
+    "it": "it_email",
+    "workplace": "workplace_email",
+    "manager": "manager_email",
+    "buddy": "buddy_email",
+    "finance": "people_ops_email"
+  },
+  "task_templates": [
+    {
+      "id": "confirm_start",
+      "title": "Confirm start date and work location",
+      "owner_role": "people",
+      "offset_days": -10,
+      "phase": "pre-start"
+    },
+    {
+      "id": "hris_profile",
+      "title": "Create the HRIS profile and start the onboarding workflow",
+      "owner_role": "people",
+      "offset_days": -10,
+      "phase": "pre-start"
+    },
+    {
+      "id": "assign_buddy",
+      "title": "Assign an onboarding buddy and introduce them",
+      "owner_role": "manager",
+      "offset_days": -7,
+      "phase": "pre-start"
+    },
+    {
+      "id": "laptop_mdm",
+      "title": "Image or enroll the laptop in MDM and confirm ship or locker",
+      "owner_role": "it",
+      "offset_days": -7,
+      "phase": "pre-start",
+      "requires_laptop": true
+    },
+    {
+      "id": "badge_desk",
+      "title": "Order badge and assign a desk",
+      "owner_role": "workplace",
+      "offset_days": -5,
+      "phase": "pre-start",
+      "arrangements": [
+        "office",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "remote_kit",
+      "title": "Ship the remote kit",
+      "owner_role": "workplace",
+      "offset_days": -7,
+      "phase": "pre-start",
+      "arrangements": [
+        "remote"
+      ]
+    },
+    {
+      "id": "calendar_holds",
+      "title": "Place day-1 calendar holds",
+      "owner_role": "people",
+      "offset_days": -5,
+      "phase": "pre-start"
+    },
+    {
+      "id": "manager_prep",
+      "title": "Send the manager prep note (goals, first-week plan, tools)",
+      "owner_role": "people",
+      "offset_days": -5,
+      "phase": "pre-start"
+    },
+    {
+      "id": "welcome_email",
+      "title": "Send the welcome email to the personal inbox",
+      "owner_role": "people",
+      "offset_days": -3,
+      "phase": "pre-start"
+    },
+    {
+      "id": "payroll_setup",
+      "title": "Confirm payroll, tax forms, and direct deposit in the HRIS",
+      "owner_role": "people",
+      "offset_days": -3,
+      "phase": "pre-start",
+      "fte_only": true
+    },
+    {
+      "id": "contractor_agreement",
+      "title": "Confirm the contractor agreement and payment details are on file",
+      "owner_role": "people",
+      "offset_days": -5,
+      "phase": "pre-start",
+      "contractors_only": true
+    },
+    {
+      "id": "google_slack",
+      "title": "Provision Google Workspace and Slack",
+      "owner_role": "it",
+      "offset_days": -2,
+      "phase": "pre-start"
+    },
+    {
+      "id": "equity_grant",
+      "title": "Prepare equity grant materials (if eligible)",
+      "owner_role": "people",
+      "offset_days": -1,
+      "phase": "pre-start",
+      "fte_only": true
+    },
+    {
+      "id": "github",
+      "title": "Add to GitHub and Jira",
+      "owner_role": "it",
+      "offset_days": -1,
+      "phase": "pre-start",
+      "departments": [
+        "Engineering",
+        "Research",
+        "IT"
+      ]
+    },
+    {
+      "id": "salesforce",
+      "title": "Provision Salesforce",
+      "owner_role": "it",
+      "offset_days": -1,
+      "phase": "pre-start",
+      "departments": [
+        "Sales",
+        "Customer Success"
+      ]
+    },
+    {
+      "id": "finance_systems",
+      "title": "Provision finance-system access (least privilege)",
+      "owner_role": "finance",
+      "offset_days": -1,
+      "phase": "pre-start",
+      "departments": [
+        "Finance",
+        "Accounting"
+      ]
+    },
+    {
+      "id": "day1_host",
+      "title": "Host day-1 welcome and run the agenda on time",
+      "owner_role": "people",
+      "offset_days": 0,
+      "phase": "day-1"
+    },
+    {
+      "id": "i9_section2",
+      "title": "Complete I-9 Section 2",
+      "owner_role": "people",
+      "offset_days": 0,
+      "phase": "day-1"
+    },
+    {
+      "id": "manager_1on1",
+      "title": "Hold the manager 1:1 and share first-week goals",
+      "owner_role": "manager",
+      "offset_days": 0,
+      "phase": "day-1"
+    },
+    {
+      "id": "laptop_setup",
+      "title": "Walk through laptop login, MFA, and VPN on day 1",
+      "owner_role": "it",
+      "offset_days": 0,
+      "phase": "day-1",
+      "requires_laptop": true
+    },
+    {
+      "id": "benefits_enroll",
+      "title": "Walk through benefits enrollment and dependents",
+      "owner_role": "people",
+      "offset_days": 2,
+      "phase": "week-1",
+      "fte_only": true
+    },
+    {
+      "id": "week1_checkin",
+      "title": "People ops check-in later in week 1",
+      "owner_role": "people",
+      "offset_days": 3,
+      "phase": "week-1"
+    },
+    {
+      "id": "goals_3090",
+      "title": "Document 30/60/90 day goals",
+      "owner_role": "manager",
+      "offset_days": 5,
+      "phase": "week-1"
+    }
+  ]
+}

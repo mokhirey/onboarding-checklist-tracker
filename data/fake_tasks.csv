@@ -1,0 +1,5 @@
+task_id,employee_id,title,owner_role,owner_email,due_date,phase,status,last_reminded,notes,data_status
+EMP-1001-confirm_start,EMP-1001,Confirm start date and work location,people,people-ops@example.com,2026-01-02,pre-start,done,,,"FAKE — synthetic demo row, not a real person"
+EMP-1001-hris_profile,EMP-1001,Create the HRIS profile and start the onboarding workflow,people,people-ops@example.com,2026-01-02,pre-start,done,,,"FAKE — synthetic demo row, not a real person"
+EMP-1001-laptop_mdm,EMP-1001,Image or enroll the laptop in MDM and confirm ship or locker,it,it@example.com,2026-01-05,pre-start,done,,,"FAKE — synthetic demo row, not a real person"
+EMP-1001-assign_buddy,EMP-1001,Assign an onboarding buddy and introduce them,manager,alex.chen@example.com,2026-01-05,pre-start,done,,,"FAKE — synthetic demo row, not a real person"

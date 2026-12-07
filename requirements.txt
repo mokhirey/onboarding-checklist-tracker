@@ -1,0 +1,2 @@
+# Python 3.11+ standard library only, for the local demo and tests.
+# The Apps Script itself runs in Google Sheets and does not use this file.

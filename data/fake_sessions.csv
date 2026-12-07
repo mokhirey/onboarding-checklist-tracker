@@ -1,0 +1,4 @@
+session_id,cohort_week,session_name,session_date,start_time,facilitator_email,backup_facilitator_email,room,status,data_status
+SES-01,2026-01-12,Welcome and culture,2026-01-12,09:20,people-ops@example.com,alex.chen@example.com,SF-2A,scheduled,"FAKE — synthetic demo row, not a real person"
+SES-02,2026-01-12,Tools and security,2026-01-12,09:45,,it@example.com,SF-2A,scheduled,"FAKE — synthetic demo row, not a real person"
+SES-03,2026-01-19,Welcome and culture,2026-01-19,09:20,people-ops@example.com,,Virtual,needs_review,"FAKE — synthetic demo row, not a real person"
